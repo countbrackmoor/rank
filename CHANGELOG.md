@@ -4,6 +4,14 @@ Pairwise comparison prioritizer. Repo: `countbrackmoor/rank`.
 
 ---
 
+## 2026-08-06 — Clear button on entry screen
+
+### Added
+- **Clear** button next to "Rank them →" on the list-entry screen — empties the textarea instantly, no confirmation needed since nothing has been ranked yet
+- New `.entry-row` / `.btn-clear` styles matching the ghost-button language
+
+---
+
 ## 2026-08-06 — Reset button during comparison
 
 ### Added

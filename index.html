@@ -94,6 +94,24 @@
     .btn-go:hover { opacity: 0.85; }
     .btn-go:active { transform: scale(0.98); }
 
+    .entry-row { display: flex; gap: 10px; align-items: center; }
+    .btn-clear {
+      padding: 15px 22px;
+      background: transparent;
+      border: 1px solid #222;
+      color: #7a7268;
+      font-family: 'Barlow Condensed', sans-serif;
+      font-weight: 700;
+      font-size: 12px;
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+      cursor: pointer;
+      border-radius: 0;
+      transition: border-color 0.15s, color 0.15s;
+    }
+    .btn-clear:hover { border-color: #eae4d4; color: #eae4d4; }
+    .btn-clear:active { transform: scale(0.98); }
+
     /* ── Progress ── */
     .prog { margin-bottom: 36px; }
     .prog-track {
@@ -417,7 +435,10 @@
         <p class="caption">One item per line — tasks, movies, goals, projects. We'll rank them through head-to-head comparison until a clear order emerges.</p>
         <textarea id="item-input" class="ta" placeholder="Item one&#10;Item two&#10;Item three&#10;Item four"></textarea>
         <p class="ta-hint">one item per line · minimum 2</p>
-        <button class="btn-go" onclick="handleStart()">Rank them &#8594;</button>
+        <div class="entry-row">
+          <button class="btn-go" onclick="handleStart()">Rank them &#8594;</button>
+          <button class="btn-clear" onclick="handleClearInput()">Clear</button>
+        </div>
       </div>
 
       <!-- ── PHASE 2: COMPARE ──────────────────────────────────── -->
@@ -714,6 +735,12 @@
     function handleChange() {
       document.getElementById('item-input').value = items.join('\n');
       showPhase('entry');
+    }
+
+    // Just empties the textarea on the entry screen — no confirmation,
+    // nothing has been ranked yet so there's nothing to lose.
+    function handleClearInput() {
+      document.getElementById('item-input').value = '';
     }
   </script>
   <script src="../nav.js" onerror="void 0"></script>

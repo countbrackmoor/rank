@@ -23,6 +23,7 @@ Every unique pair is compared exactly once. For *n* items that's *n(n−1)/2* co
 - **Tie handling** — items with equal wins are flagged as tied in the final results
 - **Edit & restart** — return to the list entry phase with your items preserved, or wipe everything and start fresh
 - **Reset mid-comparison** — a confirm-gated Reset button in the compare phase lets you abandon a ranking in progress without finishing every pair
+- **Clear entry** — a Clear button on the list-entry screen instantly empties the textarea (no confirmation, since nothing's been ranked yet)
 - **No backend** — pure HTML/CSS/JS, no accounts, no data leaves your browser
 
 ---
