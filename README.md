@@ -22,6 +22,7 @@ Every unique pair is compared exactly once. For *n* items that's *n(n−1)/2* co
 - **Live standings** — ranking updates in real time during comparison phase
 - **Tie handling** — items with equal wins are flagged as tied in the final results
 - **Edit & restart** — return to the list entry phase with your items preserved, or wipe everything and start fresh
+- **Reset mid-comparison** — a confirm-gated Reset button in the compare phase lets you abandon a ranking in progress without finishing every pair
 - **No backend** — pure HTML/CSS/JS, no accounts, no data leaves your browser
 
 ---

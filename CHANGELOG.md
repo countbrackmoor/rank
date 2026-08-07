@@ -4,6 +4,18 @@ Pairwise comparison prioritizer. Repo: `countbrackmoor/rank`.
 
 ---
 
+## 2026-08-06 — Reset button during comparison
+
+### Added
+- **Reset** button in the compare phase header, next to "Which matters more?" — lets users abandon an in-progress ranking without finishing all comparisons or reloading the page
+- Confirmation prompt (`window.confirm`) before reset fires from mid-comparison, since in-progress standings would otherwise be lost silently
+- New `.cmp-hd` / `.btn-reset` styles matching the existing ghost-button language (transparent bg, `#222` border, lime `#c8f72a` hover)
+
+### Notes
+- Results-phase "Start over" button (`handleReset()`) is unchanged; the new button calls a wrapping `handleResetConfirm()` that gates the same reset logic behind a confirmation dialog
+
+---
+
 ## 2026-06-21 — Changelog established
 
 ### Added
