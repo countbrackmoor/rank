@@ -48,3 +48,7 @@ The gorgon.live nav bar (`← gorgon.live`) loads via `../nav.js` when served un
 ## Stack
 
 Pure HTML · CSS · Vanilla JS · Google Fonts CDN
+
+## Icon
+
+`icons/icon.svg` is the source (lime ranked bars with a #1 marker, the hub card motif). The PNGs are renders of it: `apple-touch-icon.png` (180, iPhone Home Screen), `icon-192.png` and `icon-512.png`. Re-render them when the SVG changes.
